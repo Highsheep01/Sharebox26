@@ -10,6 +10,7 @@
 - [全局任务与依赖](../TASKS.md)
 - [本工作区任务及验收](TASKS.md)
 - [产物归档说明](deliverables/README.md)
+- [采购清单与数据归档](procurement/README.md)
 
 ## 如何开始
 
