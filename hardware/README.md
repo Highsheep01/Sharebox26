@@ -1,0 +1,34 @@
+# Hardware 工作区
+
+> 仓库内工作区 · 对应 PRD v1.2 · 所有任务尚待认领
+
+负责柜体大小、材质、格口数量与分配、门锁与感知、PCB、供电、灯光、BOM、装配和维护方案。
+
+## 入口
+
+- [统一产品需求](../PRD.md)
+- [全局任务与依赖](../TASKS.md)
+- [本工作区任务及验收](TASKS.md)
+- [产物归档说明](deliverables/README.md)
+
+## 如何开始
+
+先读取 D01、R05 和 R06 的输出，再开展 H01。尺寸、材料和格子数未确认前先保留草案，不冻结制造参数。
+
+## 协作边界
+
+与 Software 共用柜体—设备—格口—锁的编号和接口；向联调评审提供新设计与验证输入。旧 CAD 不恢复。
+
+## 本工作区任务
+
+| 编号 / GitHub Issue | 任务详情 |
+| --- | --- |
+| [H01 / #2](https://github.com/Tori-123/Sharebox26/issues/2) | [确定目标物品、柜体大小、格口数量及分配](TASKS.md#h01) |
+| [H02 / #3](https://github.com/Tori-123/Sharebox26/issues/3) | [确定材质、结构、门体及安装方案](TASKS.md#h02) |
+| [H03 / #4](https://github.com/Tori-123/Sharebox26/issues/4) | [确定锁控、状态感知与格口寻址方案](TASKS.md#h03) |
+| [H04 / #8](https://github.com/Tori-123/Sharebox26/issues/8) | [完成 PCB 架构、驱动通道与接口定义](TASKS.md#h04) |
+| [H05 / #6](https://github.com/Tori-123/Sharebox26/issues/6) | [核算供电、同时动作限制、保护及散热](TASKS.md#h05) |
+| [H06 / #5](https://github.com/Tori-123/Sharebox26/issues/5) | [确定灯光、状态提示与开门交互](TASKS.md#h06) |
+| [H07 / #9](https://github.com/Tori-123/Sharebox26/issues/9) | [汇总新设计、BOM、成本及装配维护方案](TASKS.md#h07) |
+
+本文件夹保存此方向的任务和产物，不另建一份产品需求。调研或设计没有结论时应记录待确认，不能用文件夹创建代替任务完成。
