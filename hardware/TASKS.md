@@ -34,7 +34,7 @@ GitHub：[H02 / #3](https://github.com/Tori-123/Sharebox26/issues/3)。
 
 交付物：材料及厚度对比、新结构草案、门铰和连接方式、安装维护要求。
 
-归档位置：本工作区 `deliverables/H02-<产物名称>`；待实际执行时创建，不预填结果。
+归档位置：[deliverables/H02-材质与报价比较.md](deliverables/H02-材质与报价比较.md)（2026-12-08 草案，不是完成证据，也不是厂家报价）。
 
 验收条件：
 
